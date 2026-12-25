@@ -1,0 +1,25 @@
+{
+  "generatedAt": "2026-12-25T20:38:17.020Z",
+  "sources": {
+    "tencent": {
+      "ok": true,
+      "count": 17
+    },
+    "meituan": {
+      "ok": true,
+      "count": 177
+    },
+    "netease": {
+      "ok": true,
+      "count": 134
+    },
+    "bytedance": {
+      "ok": true,
+      "count": 49
+    },
+    "xiaohongshu_minimax": {
+      "ok": true,
+      "count": 24
+    }
+  }
+}
