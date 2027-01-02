@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-02T02:01:07.986Z",
+  "generatedAt": "2027-01-02T09:18:29.111Z",
   "sources": {
     "tencent": {
       "ok": true,
@@ -36,7 +36,7 @@
       "jdText": "1、协助推进AI创作的产品链路优化，参与相关需求梳理、方案讨论、测试验收及内部工具的迭代；\n2、参与面向国际化市场的AI互动内容评测，协助搭建和持续优化评测标准、测试集并开展评估；\n3、参与产品分析及行业趋势研究，了解不同国家和地区用户对互动效果内容的偏好，沉淀典型案例、用户反馈和产品洞察；\n4、协调设计、研发、运营等合作团队，跟进产品需求、评测任务和数据反馈，提升协作效率。",
       "summary": "",
       "postedAt": "",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2027-01-02T02:01:07.986Z",
       "publicOnly": true,
       "isBaseline": false
@@ -53,7 +53,7 @@
       "jdText": "1、负责TikTok直播治理相关业务的大模型策略运营工作，深入挖掘业务场景，结合大模型完成解决方案的设计，并协同其他部门推动方案落地；\n2、配合业务团队进行模型迭代、效果评估、数据清洗、测试集优化等工作，与产品技术合作推进模型优化；\n3、基于数据和案例分析，通过Prompt迭代及优化，提高模型对相应业务场景的理解能力并进行效果回收。",
       "summary": "",
       "postedAt": "",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2027-01-02T02:01:07.986Z",
       "publicOnly": true,
       "isBaseline": false
@@ -88,7 +88,7 @@
       "summary": "",
       "publicOnly": true,
       "firstSeenAt": "2027-01-01T20:55:14.693Z",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "isBaseline": false,
       "postedAt": ""
     },
@@ -161,7 +161,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-31T16:30:14.857Z",
       "isBaseline": false
     },
@@ -177,7 +177,7 @@
       "jdText": "1、负责架构设计和开发，为亿级用户提供优质顺畅的信息服务和极致体验；\n2、参与设计系统技术方案，核心代码开发和系统调优；\n3、参与制定代码规范、测试规范，建立起开发质量控制方法；\n4、协助团队攻克各种高并发、数据隔离、系统解耦等方面的技术难关；\n5、参与各专项技术调研，新技术引入等前瞻项目；\n6、参与机器学习与异构计算系统研发。",
       "summary": "",
       "postedAt": "",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-31T16:30:14.857Z",
       "publicOnly": true,
       "isBaseline": false
@@ -194,7 +194,7 @@
       "summary": "",
       "publicOnly": true,
       "firstSeenAt": "2026-12-31T16:30:14.857Z",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "isBaseline": false,
       "postedAt": ""
     },
@@ -213,7 +213,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-31T08:00:04.618Z",
       "isBaseline": false
     },
@@ -229,7 +229,7 @@
       "jdText": "1、数据分析与洞察：负责用户行为数据的采集、清洗与分析，包括但不限于用户意图分类标注、负面案例归因分析、分类占比统计等，从数据中提炼产品方向；\n2、策略文档输出：参与产品策略需求文档的撰写与迭代，完成场景梳理、理想态定义、Skill定义等文档工作；\n3、跨团队协作：与算法、工程、设计等角色紧密协作，准确传达产品需求，跟进功能落地过程中的技术方案对齐与效果验收；\n4、AI能力评估：参与大模型能力在具体业务场景中的应用评估，包括工具调用准确率分析、Function Call参数提取质量评估、工具调用链路设计等。",
       "summary": "",
       "postedAt": "",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-31T08:00:04.618Z",
       "publicOnly": true,
       "isBaseline": false
@@ -246,7 +246,7 @@
       "jdText": "1、负责Agent一部分场景的工具和功能的产品定义和工具链路设计，评测与效果优化，推动从需求到体验验证的完整闭环，端到端为体验持续优化负责；\n2、基于问答体验整体目标，拆解和收集各个模块的评测、反馈、指标上的负面案例，做好归因，驱动上下游优化相关问题；\n3、负责用户内测与体验反馈闭环，做好人群定义、用户反馈的自动化整理和高优问题追踪，确保用户和反馈质量，确保高优问题得到解决，并探索使用AI工具和自动化提高反馈处理与内测管理效率。",
       "summary": "",
       "postedAt": "",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-31T08:00:04.618Z",
       "publicOnly": true,
       "isBaseline": false
@@ -263,7 +263,7 @@
       "jdText": "1、数据驱动，通过各类业务指标发现业务问题，并进行归因；\n2、联动各相关业务团队，将分析产出的可执行方案，做好目标制定，从0-1跟进落地，并使用定量、定性等方法追踪效果与影响，持续优化认知、敏捷迭代；\n3、针对国际商业化业务，展开安全策略相关分析与研究，前置性识别业务风险与收入平衡痛点并设计解决方案。",
       "summary": "",
       "postedAt": "",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-31T08:00:04.618Z",
       "publicOnly": true,
       "isBaseline": false
@@ -297,7 +297,7 @@
       "jdText": "1、参与系统架构设计、优化，提升系统性能和开发效率，保证高并发高可靠；\n2、通过不断的技术研究和创新，推动业务的快速发展和高效迭代；\n3、善于从工作中抽象和归纳问题，用技术方案高效解决；\n4、负责建设抖音电商研发数据报表功能建设，负责从数据仓建设研发团队日常监控业务和技术报表；\n5、负责对联盟和行业的业务进行数据建设和分析，对问题进行归因和总结。",
       "summary": "",
       "postedAt": "",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-31T08:00:04.618Z",
       "publicOnly": true,
       "isBaseline": false
@@ -314,7 +314,7 @@
       "summary": "",
       "publicOnly": true,
       "firstSeenAt": "2026-12-31T08:00:04.618Z",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "isBaseline": false,
       "postedAt": ""
     },
@@ -330,7 +330,7 @@
       "summary": "",
       "publicOnly": true,
       "firstSeenAt": "2026-12-31T08:00:04.618Z",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "isBaseline": false,
       "postedAt": ""
     },
@@ -346,7 +346,7 @@
       "summary": "",
       "publicOnly": true,
       "firstSeenAt": "2026-12-31T08:00:04.618Z",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "isBaseline": false,
       "postedAt": ""
     },
@@ -362,7 +362,7 @@
       "summary": "",
       "publicOnly": true,
       "firstSeenAt": "2026-12-31T08:00:04.618Z",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "isBaseline": false,
       "postedAt": ""
     },
@@ -396,7 +396,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-30T18:31:55.152Z",
       "isBaseline": false
     },
@@ -495,7 +495,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-30T10:54:56.921Z",
       "isBaseline": false
     },
@@ -514,7 +514,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-30T10:54:56.921Z",
       "isBaseline": false
     },
@@ -533,7 +533,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-30T10:54:56.921Z",
       "isBaseline": false
     },
@@ -552,7 +552,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-30T10:54:56.921Z",
       "isBaseline": false
     },
@@ -568,7 +568,7 @@
       "jdText": "1、负责抖音基础产品核心容器的设计，主导AI Feature在个人页、侧边栏等全局容器的应用层落地，将AI能力融入用户流程；\n2、负责AI Feature从场景洞察、需求分析、产品设计到上线追踪的完整生命周期，对关键数据指标负责；\n3、与研发、算法、设计等团队紧密协作，推动AI产品方案高质量落地。",
       "summary": "",
       "postedAt": "",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-30T10:54:56.921Z",
       "publicOnly": true,
       "isBaseline": false
@@ -669,7 +669,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-30T02:46:33.985Z",
       "isBaseline": false
     },
@@ -687,7 +687,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-30T02:46:33.985Z",
       "isBaseline": false
     },
@@ -706,26 +706,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
-      "firstSeenAt": "2026-12-30T02:46:33.985Z",
-      "isBaseline": false
-    },
-    {
-      "platform": "netease_ats",
-      "externalId": "76644",
-      "applyUrl": "https://hr.163.com/job-detail.html?id=76644&lang=zh",
-      "company": "网易",
-      "title": "摄影及后期制作",
-      "area": "北京",
-      "team": "网易传媒 / 传媒事业群",
-      "jobType": "实习",
-      "education": "不限",
-      "jdText": "岗位职责\n1、负责数码频道《惊奇科技》中长视频栏目的剪辑与后期制作，包括达芬奇调色、3D渲染、AE特效等后期细化制作流程；\n2、参与《网易数码》视频号内容部分剪辑与后期制作；\n3、参与短视频、中长视频的评测产品拍摄；灯光布置以及拍摄设备的校对；\n4、《网易数码》作为频道内主要商业化栏目之一，需技术优秀，经验丰富的剪辑与后期制作人员。\n\n岗位要求\n1、本科学历及以上，热爱视频制作与产品或汽车的拍摄；\n2、联系实习3个月及以上，大四、研一研二同学优先，每周5天。",
-      "summary": "",
-      "postedAt": "",
-      "publicOnly": true,
-      "scale": "10000人以上",
-      "lastSeenAt": "2026-12-30T02:46:33.985Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-30T02:46:33.985Z",
       "isBaseline": false
     },
@@ -759,7 +740,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-29T21:17:55.621Z",
       "isBaseline": false
     },
@@ -775,7 +756,7 @@
       "jdText": "1、围绕达人营销议题，深入理解PGC作者诉求，挖掘作者营销价值，推进作者与商家的商单合作；\n2、协助梳理运营执行流程，推动项目按要求执行，持续追踪与复盘，及时发现问题并优化流程；\n3、分行业打造PGC作者变现案例展示，参与跨团队协作及外部机构沟通，助力业务拿到结果；\n4、持续洞察达人营销内外部动态，及时获取相关资讯，开展达人与客户调研，结合业务发展阶段输出建议。",
       "summary": "",
       "postedAt": "",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-29T21:17:55.621Z",
       "publicOnly": true,
       "isBaseline": false
@@ -795,7 +776,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-29T13:40:18.382Z",
       "isBaseline": false
     },
@@ -887,22 +868,6 @@
     },
     {
       "platform": "feishu_ats",
-      "applyUrl": "https://job.xiaohongshu.com/campus/intern/position/23460",
-      "externalId": "cf4826dca6-23460",
-      "company": "小红书",
-      "title": "买手运营（标杆明星）实习生",
-      "area": "上海市",
-      "jobType": "实习",
-      "jdText": "1、明星挖掘:筛选站内优质明星账号，协助策划明星直播 方案，推动艺人开播 2、账号运营: -日常答疑，及时解答明星账号遇到的各类问题； -排期收集，及时收集各明星的带货计划，做好前置运营规 划； -活动宣发，透出平台各类行业活动玩法，推动明星参与 -信息收集，汇总各类行业所需的明星数据 3、人货撮合:承接达人品牌合作需求，找到适配的商品提 升整体的带货效率 4、数据分析:通过直播复盘等数据分析帮助明星提升站内 经营效率",
-      "summary": "",
-      "publicOnly": true,
-      "firstSeenAt": "2026-12-29T13:40:18.382Z",
-      "lastSeenAt": "2026-12-30T02:46:33.985Z",
-      "isBaseline": false,
-      "postedAt": ""
-    },
-    {
-      "platform": "feishu_ats",
       "applyUrl": "https://job.xiaohongshu.com/campus/intern/position/23532",
       "externalId": "cf4826dca6-23532",
       "company": "小红书",
@@ -931,26 +896,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
-      "firstSeenAt": "2026-12-29T04:42:12.600Z",
-      "isBaseline": false
-    },
-    {
-      "platform": "netease_ats",
-      "externalId": "78468",
-      "applyUrl": "https://hr.163.com/job-detail.html?id=78468&lang=zh",
-      "company": "网易",
-      "title": "游戏玩法策划实习生（逆水寒手游）",
-      "area": "杭州",
-      "team": "网易游戏（雷火） / 雷火事业群",
-      "jobType": "实习",
-      "education": "本科",
-      "jdText": "岗位职责\n1. 负责撰写系统与玩法的设计，以及相关数据配置；\n2. 负责与美术、程序沟通，推动游戏系统的研发制作并测试验收。\n\n岗位要求\n1. 游戏经历丰富，有清晰的游戏系统设计思路，有系统策划案例或gamejam独立游戏落地经历更佳；\n2. 逻辑思维清晰，能够正确理解用户需求和项目目标；\n3. 具有优秀的文档写作能力和口头表达能力；\n4. 对细节敏感，对画面、音效、UI、AI等均有一定程度的理解与追求；\n5. 对mmo等内容类型游戏拥有丰富的理解与经验，对于促进玩家社交聚集有深入思考。",
-      "summary": "",
-      "postedAt": "",
-      "publicOnly": true,
-      "scale": "10000人以上",
-      "lastSeenAt": "2026-12-30T02:46:33.985Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-29T04:42:12.600Z",
       "isBaseline": false
     },
@@ -969,7 +915,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-29T04:42:12.600Z",
       "isBaseline": false
     },
@@ -985,23 +931,7 @@
       "summary": "",
       "publicOnly": true,
       "firstSeenAt": "2026-12-29T04:42:12.600Z",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
-      "isBaseline": false,
-      "postedAt": ""
-    },
-    {
-      "platform": "feishu_ats",
-      "applyUrl": "https://job.xiaohongshu.com/campus/intern/position/18132",
-      "externalId": "cf4826dca6-18132",
-      "company": "小红书",
-      "title": "用户理解算法实习生",
-      "area": "北京市、上海市",
-      "jobType": "实习",
-      "jdText": "1. 基于小红书社区用户海量的行为数据，利用迁移学习、多场景多目标、序列建模等方式构建统一用户表征、人群圈层和可解释用户兴趣； 2. 协助推动LLM、Agent 等前沿技术在小红书落地，共同构建覆盖全站用户&人群兴趣变迁和消费意图的知识基座，优化用户推荐、搜索、广告、电商等核心场景的体验。",
-      "summary": "",
-      "publicOnly": true,
-      "firstSeenAt": "2026-12-29T04:42:12.600Z",
-      "lastSeenAt": "2026-12-30T02:46:33.985Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "isBaseline": false,
       "postedAt": ""
     },
@@ -1020,7 +950,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-28T22:38:53.283Z",
       "isBaseline": false
     },
@@ -1036,26 +966,10 @@
       "jdText": "1、与SaaS/To B业务结合，完成专项数据分析，协助数据架构和数仓模型搭建、异动归因、BI构建、埋点建设等工作；\n2、学习前沿的AI技术，深度参与业务团队日常工作，通过数据挖掘业务问题，协同团队搭建AI工具提效；\n3、归纳业务常用数据需求，通过通用型方案解决共性问题；\n4、熟悉字节跳动数据平台产品，面向业务团队推广常用数据工具，提升团队数据应用能力。",
       "summary": "",
       "postedAt": "",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-28T22:38:53.283Z",
       "publicOnly": true,
       "isBaseline": false
-    },
-    {
-      "platform": "feishu_ats",
-      "applyUrl": "https://job.xiaohongshu.com/campus/intern/position/21708",
-      "externalId": "cf4826dca6-21708",
-      "company": "小红书",
-      "title": "多模态算法实习生-电商治理业务",
-      "area": "上海市、北京市",
-      "jobType": "实习",
-      "jdText": "1. 参与内容理解、机器学习、流量调控算法在小红书电商生态治理场景的落地，覆盖笔记/商品/直播/账号等场景； 2. 参与多模态识别、计算机视觉、自然语言处理、语言/多模态大模型、决策树模型等算法的研发与迭代，协助通过样本去噪、样本生成、自监督、few-shot 等手段提升治理效果； 3. 协助完成算法实验、数据分析、模型评估等工作，支持团队算法方案的快速验证与优化。",
-      "summary": "",
-      "publicOnly": true,
-      "firstSeenAt": "2026-12-28T22:38:53.283Z",
-      "lastSeenAt": "2026-12-30T02:46:33.985Z",
-      "isBaseline": false,
-      "postedAt": ""
     },
     {
       "platform": "meituan_ats",
@@ -1071,7 +985,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-28T11:48:40.837Z",
       "isBaseline": false
     },
@@ -1090,7 +1004,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-28T11:48:40.837Z",
       "isBaseline": false
     },
@@ -1109,7 +1023,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-28T11:48:40.837Z",
       "isBaseline": false
     },
@@ -1128,7 +1042,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-28T11:48:40.837Z",
       "isBaseline": false
     },
@@ -1147,7 +1061,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-28T11:48:40.837Z",
       "isBaseline": false
     },
@@ -1166,7 +1080,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-28T11:48:40.837Z",
       "isBaseline": false
     },
@@ -1185,7 +1099,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-28T11:48:40.837Z",
       "isBaseline": false
     },
@@ -1201,7 +1115,7 @@
       "jdText": "1、业务指标体系建设：负责UGC相关内容从供给到分发全链路的指标体系建设，搭建高效看板以及建立监控机制；\n2、日常数据支持与归因：能够进行核心指标的多维度拆解与下钻，定位问题，做好与产品/推荐等配合，推进优化方案落地；\n3、实验设计与回收：参与A/B实验的全流程设计与评估，基于严谨的实验分析支持业务策略迭代，量化策略效果；\n4、专题分析：分析各项影响业务提升与增长的因素与细节，结合业务目标洞察业务现状及问题，给出可落地的优化方案。",
       "summary": "",
       "postedAt": "",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-28T11:48:40.837Z",
       "publicOnly": true,
       "isBaseline": false
@@ -1238,7 +1152,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-28T02:55:16.786Z",
       "isBaseline": false
     },
@@ -1257,7 +1171,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-28T02:55:16.786Z",
       "isBaseline": false
     },
@@ -1273,7 +1187,7 @@
       "jdText": "1、参与企业知识库或企业相关业务Agent的产品设计，包括行业洞察、产品方法论、客户案例等内容的结构化沉淀；\n2、调研行业内业务场景的最佳实践，输出产品分析与机会点洞察；\n3、跟踪Agent运行数据与用户反馈，参与产品迭代与能力升级；\n4、调研前沿AI Agent技术与行业应用，输出产品机会点建议。",
       "summary": "",
       "postedAt": "",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-27T18:56:32.146Z",
       "publicOnly": true,
       "isBaseline": false
@@ -1344,7 +1258,7 @@
       "jdText": "1、负责内部通用Agent产品Aime的需求调研、分析和规划，推动项目高效运转，严格把控产品体验；\n2、负责跨多职能团队合作（研发、算法、设计、测试、运营等），推动关键用户体验的实现和交付；\n3、参与能力建设与迭代，包括但不限于：文档库（知识管理）、Skill能力扩展、外部Connector接入、Plugin/插件机制等方向，围绕「可用性、可扩展性、可运营性」持续优化；\n4、梳理并优化关键用户链路与信息架构；建立并跟进数据与反馈闭环：定义核心指标与埋点方案，分析问题与机会点，推动方案落地并进行上线复盘。",
       "summary": "",
       "postedAt": "",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-26T15:45:16.935Z",
       "publicOnly": true,
       "isBaseline": false
@@ -1361,7 +1275,7 @@
       "jdText": "1、分析AI视频创作工具产品链路卡点，推动链路优化，提升用户使用体验；\n2、评估模型对产品的综合价值，构造评测集，接入、替换视频模型；\n3、通过产品分析、案例分析、数据分析等多种手段辅助各项工作推进，洞察有效增长策略与方法。",
       "summary": "",
       "postedAt": "",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-26T15:45:16.935Z",
       "publicOnly": true,
       "isBaseline": false
@@ -1397,7 +1311,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-26T01:18:59.308Z",
       "isBaseline": false
     },
@@ -1413,7 +1327,7 @@
       "jdText": "1、负责商业化广告AI产品策略工作，包括但不限于AIGC样式、AIGC创意策略、AI搜广告变现、智能销售等；\n2、洞察和理解上述领域内具体工作事项的需求，结合反馈和用户体验，设计和迭代业务核心指标和方向，产出产品方案，包括但不限于抽象产品业务模块的设计、产品策略等；\n3、AI产品方案落地，深度联动算法、研发团队，基于AI大模型技术在各个场景应用落地，推进内部交流，协同业务团队、算法、研发团队，保证团队合作的顺畅，不同产品之间的协作等；\n4、开展行业与产品分析，跟踪AI在广告领域的行业趋势、产品动态及技术进展，结合自身产品优势制定差异化竞争策略，提出前瞻性产品创新方向并推动验证。",
       "summary": "",
       "postedAt": "",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-26T01:18:59.308Z",
       "publicOnly": true,
       "isBaseline": false
@@ -1466,7 +1380,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -1484,7 +1398,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -1502,7 +1416,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -1520,7 +1434,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -1538,7 +1452,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -1556,7 +1470,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -1574,7 +1488,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -1592,7 +1506,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -1610,7 +1524,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -1628,7 +1542,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -1646,7 +1560,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -1664,7 +1578,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -1682,7 +1596,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -1700,7 +1614,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -1718,7 +1632,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -1736,7 +1650,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -1754,7 +1668,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -1772,7 +1686,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -1790,7 +1704,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -1808,7 +1722,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -1826,7 +1740,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -1844,7 +1758,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -1862,7 +1776,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -1880,7 +1794,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -1898,7 +1812,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -1916,7 +1830,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -1934,7 +1848,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -1952,7 +1866,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -1970,7 +1884,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -1988,7 +1902,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -2006,7 +1920,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -2024,7 +1938,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -2042,7 +1956,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -2060,7 +1974,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -2078,7 +1992,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -2096,7 +2010,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -2114,7 +2028,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -2132,7 +2046,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -2150,7 +2064,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -2168,7 +2082,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -2186,7 +2100,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -2204,7 +2118,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -2222,7 +2136,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -2240,7 +2154,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -2258,7 +2172,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -2276,7 +2190,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -2294,7 +2208,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -2312,7 +2226,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -2330,7 +2244,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -2348,7 +2262,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -2366,7 +2280,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -2384,7 +2298,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -2402,7 +2316,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -2420,7 +2334,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -2438,7 +2352,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -2456,7 +2370,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -2474,7 +2388,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -2492,7 +2406,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -2510,7 +2424,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -2528,7 +2442,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -2546,7 +2460,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -2564,7 +2478,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -2582,7 +2496,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -2600,7 +2514,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -2618,7 +2532,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -2636,7 +2550,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -2654,7 +2568,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -2672,7 +2586,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -2690,7 +2604,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -2708,7 +2622,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -2726,7 +2640,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -2744,7 +2658,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -2762,7 +2676,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -2780,7 +2694,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -2798,7 +2712,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -2816,7 +2730,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -2834,7 +2748,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -2852,7 +2766,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -2870,7 +2784,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -2888,7 +2802,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -2906,7 +2820,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -2924,7 +2838,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -2942,7 +2856,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -2960,7 +2874,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -2978,7 +2892,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -2996,7 +2910,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -3014,7 +2928,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -3032,7 +2946,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -3050,7 +2964,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -3068,7 +2982,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -3086,7 +3000,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -3104,7 +3018,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -3122,7 +3036,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -3140,7 +3054,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -3158,7 +3072,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -3176,7 +3090,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -3194,7 +3108,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -3212,7 +3126,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -3230,7 +3144,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -3248,7 +3162,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -3266,7 +3180,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -3284,7 +3198,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -3302,7 +3216,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -3320,7 +3234,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -3338,7 +3252,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -3356,7 +3270,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -3374,7 +3288,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -3392,7 +3306,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -3410,7 +3324,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -3428,7 +3342,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -3446,7 +3360,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -3464,7 +3378,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -3482,7 +3396,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -3500,7 +3414,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -3518,7 +3432,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -3536,7 +3450,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -3554,7 +3468,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -3572,7 +3486,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -3590,7 +3504,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -3608,7 +3522,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -3626,7 +3540,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -3644,7 +3558,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -3662,7 +3576,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -3680,7 +3594,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -3698,7 +3612,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -3716,7 +3630,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -3734,7 +3648,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -3752,7 +3666,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -3770,7 +3684,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -3788,7 +3702,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -3806,7 +3720,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -3824,7 +3738,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -3842,7 +3756,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -3860,7 +3774,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -3878,7 +3792,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -3896,7 +3810,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -3914,7 +3828,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -3932,7 +3846,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -3950,7 +3864,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -3968,7 +3882,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -3986,7 +3900,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -4004,7 +3918,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -4022,7 +3936,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -4040,7 +3954,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -4058,7 +3972,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -4076,7 +3990,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -4094,7 +4008,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -4112,7 +4026,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -4130,7 +4044,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -4148,7 +4062,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -4166,7 +4080,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -4184,7 +4098,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -4202,7 +4116,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -4220,7 +4134,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -4238,7 +4152,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -4256,7 +4170,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -4274,7 +4188,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -4292,7 +4206,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -4310,7 +4224,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -4328,7 +4242,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -4346,7 +4260,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -4364,7 +4278,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -4382,7 +4296,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -4400,7 +4314,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -4418,7 +4332,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -4436,7 +4350,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -4454,7 +4368,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -4472,7 +4386,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -4490,7 +4404,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -4508,7 +4422,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -4526,7 +4440,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -4544,7 +4458,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -4562,7 +4476,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -4580,7 +4494,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -4598,7 +4512,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -4616,7 +4530,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -4634,7 +4548,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -4652,7 +4566,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -4670,7 +4584,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -4688,7 +4602,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -4706,7 +4620,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -4724,7 +4638,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -4742,7 +4656,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -4760,7 +4674,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -4778,7 +4692,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -4796,7 +4710,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -4814,7 +4728,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -4833,7 +4747,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -4852,7 +4766,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -4871,7 +4785,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -4890,7 +4804,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -4909,7 +4823,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -4928,7 +4842,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -4947,7 +4861,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -4966,7 +4880,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -4985,7 +4899,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -5004,7 +4918,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -5023,7 +4937,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -5042,7 +4956,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -5061,7 +4975,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -5080,7 +4994,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -5099,7 +5013,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -5118,7 +5032,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -5137,7 +5051,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -5156,7 +5070,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -5175,7 +5089,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -5194,7 +5108,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -5213,7 +5127,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -5232,7 +5146,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -5251,7 +5165,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -5270,7 +5184,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -5289,7 +5203,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -5308,7 +5222,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -5327,7 +5241,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -5346,7 +5260,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -5365,7 +5279,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -5384,7 +5298,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -5403,7 +5317,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -5422,7 +5336,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -5441,7 +5355,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -5460,7 +5374,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -5479,7 +5393,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -5498,7 +5412,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -5517,7 +5431,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -5536,7 +5450,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -5555,7 +5469,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -5574,7 +5488,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -5593,7 +5507,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -5612,7 +5526,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -5631,7 +5545,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -5650,7 +5564,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -5669,7 +5583,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -5688,7 +5602,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -5707,7 +5621,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -5726,7 +5640,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -5745,7 +5659,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -5764,7 +5678,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -5783,7 +5697,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -5802,7 +5716,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -5821,7 +5735,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -5840,7 +5754,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -5859,7 +5773,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -5878,7 +5792,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -5897,7 +5811,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -5916,7 +5830,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -5935,7 +5849,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -5954,7 +5868,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -5973,7 +5887,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -5992,7 +5906,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -6011,7 +5925,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -6030,26 +5944,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
-      "firstSeenAt": "2026-12-25T20:38:17.020Z",
-      "isBaseline": true
-    },
-    {
-      "platform": "netease_ats",
-      "externalId": "78690",
-      "applyUrl": "https://hr.163.com/job-detail.html?id=78690&lang=zh",
-      "company": "网易",
-      "title": "线索运营实习生",
-      "area": "杭州",
-      "team": "网易智邮 / 智能邮件事业部",
-      "jobType": "实习",
-      "education": "本科",
-      "jdText": "岗位职责\n岗位职责\n1. 负责外贸线索、买家信息及 Agent 对话结果的日常审核与抽检，判断线索有效性、需求完整度和买家等级。\n2. 整理并分析 Agent 漏问、错判、无效追问等 Badcase，协助完善问题分类、审核标准和处理 SOP。\n3. 参与 Agent 行业化策略优化，协助梳理行业知识、采购字段、字段优先级及对话追问逻辑。\n4. 协助分析不同买家等级、行业和需求类型的线索表现，参与制定买家培育、线索分级及商家承接策略。\n5. 协助开展策略测试及效果复盘，跟踪有效线索率、SA率、AB率和商家承接等核心指标。\n6. 维护Excel、Google Sheets中的线索及策略数据，输出基础报表和行业复盘，并跟踪相关问题闭环。\n\n岗位要求\n职位要求\n1. 本科或研究生在读，国际经济与贸易、英语及电子商务等相关专业优先。\n2. 具备良好的英文阅读能力，能够理解外贸产品信息、采购需求和基础英文对话。\n3. 能够严格按照标准执行审核，并主动记录现有规则无法覆盖的边界案例。\n4. 每周实习至少4天，连续实习3个月及以上者优先。\n5. 对外贸、AI Agent、B2B营销和线索质量管理感兴趣。",
-      "summary": "",
-      "postedAt": "",
-      "publicOnly": true,
-      "scale": "10000人以上",
-      "lastSeenAt": "2026-12-30T02:46:33.985Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -6068,7 +5963,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -6087,7 +5982,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -6106,7 +6001,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -6125,7 +6020,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -6144,7 +6039,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -6163,7 +6058,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -6182,7 +6077,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -6201,7 +6096,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -6220,7 +6115,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -6239,7 +6134,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -6258,7 +6153,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -6277,7 +6172,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -6296,7 +6191,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -6315,7 +6210,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -6334,7 +6229,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -6353,7 +6248,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -6372,7 +6267,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -6391,7 +6286,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -6410,7 +6305,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -6429,7 +6324,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -6448,7 +6343,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -6467,7 +6362,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -6486,7 +6381,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -6505,7 +6400,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -6524,7 +6419,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -6543,7 +6438,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -6562,7 +6457,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -6581,7 +6476,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -6600,7 +6495,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -6619,7 +6514,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -6638,7 +6533,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -6657,7 +6552,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -6676,7 +6571,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -6695,7 +6590,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -6714,7 +6609,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -6733,7 +6628,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -6752,7 +6647,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -6771,7 +6666,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -6790,7 +6685,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -6809,7 +6704,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -6828,7 +6723,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -6847,7 +6742,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -6866,7 +6761,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -6885,7 +6780,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -6904,7 +6799,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -6923,7 +6818,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -6942,7 +6837,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -6961,7 +6856,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -6980,7 +6875,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -6999,7 +6894,7 @@
       "postedAt": "",
       "publicOnly": true,
       "scale": "10000人以上",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "isBaseline": true
     },
@@ -7015,7 +6910,7 @@
       "jdText": "1、负责TikTok AI社交产品相关场景的评测工作，包括但不限于AI陪伴、AI分身、内容生成与社交互动玩法等方向，持续发现产品体验、模型表现和用户感知上的问题；\n2、深入理解AI社交产品的用户场景，关注年轻用户在AI陪伴、情绪互动、关系建立等场景下的真实需求，协助团队建立更符合用户预期的评测标准；\n3、参与AI产品能力的评测体系建设，包括根据理想效果制定评测标准、评测集构造、推进评测等，与算法深度合作，通过建立评测、开展评测持续提升AI产品的效果；\n4、关注AI社交、AIGC、Chatbot、虚拟角色、年轻人社交社区等行业动态，结合产品体验、用户反馈和数据现象，协助产品、算法、设计、运营等团队推动产品迭代。",
       "summary": "",
       "postedAt": "",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "publicOnly": true,
       "isBaseline": true
@@ -7083,7 +6978,7 @@
       "jdText": "1、参与TikTok Shop商家托管业务的日常运营支持，协同推进平台招商销售、达人联盟、广告投放、营销补贴等相关业务模块的项目落地；\n2、结合业务发展需要，参与经营流程梳理、策略迭代、方案评估及跨团队协同，推动关键事项高效闭环；协助开展业务评测、配置调试、问题排查及效果跟踪，支持运营策略的验证与优化；\n3、参与AI在业务场景中的应用探索，思考并推动AI工具在流程提效、替代人工操作、提升运营效率等方面的落地；主动研究并使用新工具、新方法，支持团队在效率提升、流程优化及业务创新方向上的持续迭代；\n4、负责基础文档撰写、数据分析与业务复盘，沉淀可复用的方法论与经验；在导师带领下，深入理解平台型电商业务的经营逻辑，提升商业分析、业务判断与项目推进能力。",
       "summary": "",
       "postedAt": "",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "publicOnly": true,
       "isBaseline": true
@@ -7100,7 +6995,7 @@
       "jdText": "1、产品分析：跟踪AI及内容创作类产品，分析核心功能与用户体验；\n2、产品设计：参与AI创作工具的需求梳理与交互体验设计，协助制定产品方案；\n3、效果测评与产品验收：参与AI创作效果测评及功能、交互体验验收，跟进问题修复与优化；\n4、数据分析：分析产品数据，评估功能表现，发现问题并提出优化建议。",
       "summary": "",
       "postedAt": "",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "publicOnly": true,
       "isBaseline": true
@@ -7117,7 +7012,7 @@
       "jdText": "1、商品数据产品化表达：承担电商商品流量数据的产品化表达，覆盖商品招商、选品、供给、流量转化效率等核心环节；以数据产品方式释放商品数据价值，支撑商家、行业、策略多场景应用；\n2、业务建模与标准化设计：深入理解业务逻辑，构建商品在供给侧与流量侧的应用模型；结合商品策略产品运营工作流程进行标准化设计，设计标准化、可扩展的数字化解决方案；以“供给—流量”双流程为主线，推动策略与执行全链路提效；\n3、算法融合与智能化：与算法团队共建成长预测、供需匹配、内容相关度、价格弹性等洞察模型；推动算法可解释化、可产品化落地，形成可复用的智能洞察能力；建立算法验证框架，衡量其在GMV、转化率、ROI等业务指标上的贡献；\n4、跨部门协同与推广应用：挖掘业务痛点并持续收集需求，设计产品解决具体业务问题，能够推进内部交流，协同各个团队共同完成目标，确保产品从设计到上线以及后期迭代的全生命周期管理；面向目标用户做产品推广，明确的产品发展路径和节奏，承担部分产品运营工作。",
       "summary": "",
       "postedAt": "",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "publicOnly": true,
       "isBaseline": true
@@ -7134,7 +7029,7 @@
       "jdText": "1、深度参与电商多端增长运营Agent项目，覆盖需求挖掘、产品方案设计、研发落地、线上迭代全流程，联动研发、算法、数据、业务等多方团队协同完成项目；\n2、深度参与人群圈选Agent项目，基于业务目标完成人群与商品的圈选口径设计与验证，协助搭建标签、规则与投放策略，通过数据反馈持续优化圈选精准度与转化效果；\n3、深入电商多端增长业务场景，识别影响增长表现的关键因素，从产品视角拆解问题并沉淀策略框架，完成需求梳理与方案设计，跟踪线上效果、输出优化方案以提升增长收益；\n4、参与Agent效果评测与复盘，协助定义评估指标、设计标注与实验规则，形成数据闭环，持续提升策略与Agent的质量和体验。",
       "summary": "",
       "postedAt": "",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "publicOnly": true,
       "isBaseline": true
@@ -7151,7 +7046,7 @@
       "jdText": "1、负责大语言模型在RAG知识问答、查询诊断类插件场景的落地，制定应用层的产品策略；\n2、协同运营和研发，负责Agent产品的应答能力提升，包括知识运营及策略梳理，实现产品的核心指标提升；\n3、负责各类模型的效果评测、归因，并制定模型的优化策略。",
       "summary": "",
       "postedAt": "",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "publicOnly": true,
       "isBaseline": true
@@ -7168,7 +7063,7 @@
       "jdText": "1、负责大语言模型在RAG知识问答、查询诊断类插件场景的落地，制定应用层的产品策略；\n2、协同运营和研发，负责Agent产品的应答能力提升，包括知识运营及策略梳理，实现产品的核心指标提升；\n3、负责各类模型的效果评测、归因，并制定模型的优化策略。",
       "summary": "",
       "postedAt": "",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "publicOnly": true,
       "isBaseline": true
@@ -7185,7 +7080,7 @@
       "jdText": "1、深度参与抖音电商、生活服务等领域的策略相关的AI数据应用、大模型与算法智能推荐从0到1搭建，覆盖需求挖掘、产品方案设计、研发落地、线上迭代全流程，联动研发、算法、数据、业务等多方团队推进项目；\n2、独立负责策略平台AI基建，包含知识库、Skill工具、Chatbot、AI Native等能力，完成业务调研、需求梳理、PRD撰写，能快速学习业内领先的产品、技术理念完成平台的能力迭代；\n3、跟进项目全流程推进，对齐算法、研发排期，协调解决落地卡点，推动功能上线并跟踪线上业务效果；\n4、基于业务数据、用户反馈持续迭代产品，输出优化方案，提升标签生成效率与推荐业务转化效果；\n5、参与产品中长期路线讨论，梳理大模型在策略场景下的落地机会，沉淀可复用的产品解决方案。",
       "summary": "",
       "postedAt": "",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "publicOnly": true,
       "isBaseline": true
@@ -7202,7 +7097,7 @@
       "jdText": "1、与产品研发团队深度合作与沟通，支持商业化产品的中英文文档编写；\n2、与团队内的文档工程师一起参与文档的内容管理工作例如用户反馈调用、用户行为分析等；\n3、参与AI写作相关的探索与研究。",
       "summary": "",
       "postedAt": "",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "publicOnly": true,
       "isBaseline": true
@@ -7236,7 +7131,7 @@
       "jdText": "1、极限推理性能优化：针对千亿级超大模型与复杂的视觉语言模型（VLM），在真实高并发海量流量下进行推理框架的深度定制与优化，突破系统内存与计算瓶颈，实现业界领先的吞吐量与超低延迟；\n2、前沿模型架构的底层适配与调优：面向业界前沿的新型模型结构（如MoE、Sparse Attention、Linear Attention、新型Vision Encoder等），进行深度的算子级（Kernel）开发与软硬协同调优，压榨硬件极限算力；\n3、“推理友好型”模型架构设计：跨越算法与系统的边界，从推理加速的视角参与模型架构的设计与迭代，包括Linear Attention、模型量化、KV Cache压缩、知识蒸馏等技术在线上业务的规模化落地；\n4、（针对博士/研究型实习生）前沿课题探索：围绕投机解码（Speculative Decoding）、新型多模态融合架构、长文本上下文加速、分布式推理策略等方向开展前沿研究，并在真实业务场景验证，支持AI顶会论文发表。",
       "summary": "",
       "postedAt": "",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "publicOnly": true,
       "isBaseline": true
@@ -7270,7 +7165,7 @@
       "jdText": "1、业务指标体系建设：负责UGC相关内容从供给到分发全链路的指标体系建设，搭建高效看板以及建立监控机制；\n2、日常数据支持与归因：能够进行核心指标的多维度拆解与下钻，定位问题，做好与产品/推荐等配合，推进优化方案落地；\n3、实验设计与回收：参与A/B实验的全流程设计与评估，基于严谨的实验分析支持业务策略迭代，量化策略效果；\n4、专题分析：分析各项影响业务提升与增长的因素与细节，结合业务目标洞察业务现状及问题，给出可落地的优化方案。",
       "summary": "",
       "postedAt": "",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "publicOnly": true,
       "isBaseline": true
@@ -7287,7 +7182,7 @@
       "jdText": "1、参与业务数据的日常监控与分析，协助搭建并维护数据看板及周期性报表，支持团队数据化运营；\n2、对业务核心指标进行多维度分析与异动归因，识别问题并输出优化建议，支持管理决策；\n3、参与指标体系与数据口径的梳理和治理，保障数据的准确性与一致性；\n4、承接业务方临时数据需求，完成数据提取、整理与专项分析；\n5、配合团队推进项目落地，协助跨部门的数据协作与沟通。",
       "summary": "",
       "postedAt": "",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "publicOnly": true,
       "isBaseline": true
@@ -7304,7 +7199,7 @@
       "jdText": "1、深度参与AI工具建设，负责AI项目中各个环节的案例评测，对AI结果进行敏捷有效的监控与评估；\n2、理解业务核心场景与关键指标，能够从数据现象洞察背后的用户诉求；\n3、梳理和分析业务增长问题与难点，提出假设并通过数据论证，输出业务策略和建议；\n4、有机会承担专项分析课题，深度参与分析项目的推进全过程​。",
       "summary": "",
       "postedAt": "",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "publicOnly": true,
       "isBaseline": true
@@ -7321,7 +7216,7 @@
       "jdText": "1、负责字节跳动内部AI产品Aime的业务核心指标（日活、留存、使用深度等）的日常监控与分析；\n2、针对指标异动进行归因分析，输出数据洞察和优化建议；\n3、参与产品埋点设计、数据口径梳理及埋点质量校验；\n4、搭建和维护业务数据看板，提升团队数据可视化能力；\n5、支持产品增长、功能评估等专项数据分析工作。",
       "summary": "",
       "postedAt": "",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "publicOnly": true,
       "isBaseline": true
@@ -7338,7 +7233,7 @@
       "jdText": "1、业务指标体系建设：负责UGC相关内容从供给到分发全链路的指标体系建设，搭建高效看板以及建立监控机制；\n2、日常数据支持与归因：能够进行核心指标的多维度拆解与下钻，定位问题，做好与产品/推荐等配合，推进优化方案落地；\n3、实验设计与回收：参与A/B实验的全流程设计与评估，基于严谨的实验分析支持业务策略迭代，量化策略效果；\n4、专题分析：分析各项影响业务提升与增长的因素与细节，结合业务目标洞察业务现状及问题，给出可落地的优化方案。",
       "summary": "",
       "postedAt": "",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "publicOnly": true,
       "isBaseline": true
@@ -7355,7 +7250,7 @@
       "jdText": "1、负责AI业务相关的数据分析工作，包括数据采集、异动归因、看板搭建、实验分析以及其他日常数据分析工作；\n2、参与数据体系建设，协助资深分析师完成业务数据指标的设计与建设落地，通过有效的数据建设为业务的日常决策提供数据能力支撑；\n3、梳理业务需求及逻辑，协助资深同事对产品迭代的实验效果进行分析，帮助业务明确收益、定位问题或发现机会，参与策略的制定。",
       "summary": "",
       "postedAt": "",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "publicOnly": true,
       "isBaseline": true
@@ -7372,7 +7267,7 @@
       "jdText": "1、进行深入的跨业务线业务分析，将数据转化为可操作的建议，为数据驱动的运营决策提供支持；\n2、协助端到端的数据基础设施，包括数据集优化、仪表板开发和维护；\n3、协助制定并提供全面的运营绩效数据报告，提供准确、及时的洞察，以跟踪进展并识别改进机会；\n4、灵活响应其他需要支持的事项。",
       "summary": "",
       "postedAt": "",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "publicOnly": true,
       "isBaseline": true
@@ -7389,7 +7284,7 @@
       "jdText": "1、与战略团队协作，从宏观视角完成业务规划及目标制定，提供内、外部数据测算支持，明确核心商业模型、评价业务发展情况；\n2、与产品及运营团队配合，从微观角度，通过各类数据实验、人群分析，不断优化产品流程，给出可落地的优化方案及建议，并持续推进，拿到实际结果；\n3、与数仓、研发团队合作，设计并管理业务线整体的指标字典，参与数仓搭建，提高数据利用效率，为整体数据质量负责。",
       "summary": "",
       "postedAt": "",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "publicOnly": true,
       "isBaseline": true
@@ -7406,7 +7301,7 @@
       "jdText": "1、用户反馈跟进与闭环：负责内部通用Agent平台用户群及Oncall渠道答疑，完成用户反馈、Bug的抽象分类，并推动产品研发功能优化；\n2、用户访谈与案例挖掘：与产品研发团队保持沟通，基于能力更新或重点应用场景，锁定核心用户开展深度访谈，挖掘字节跳动内部真实AI提效场景，沉淀高质量结构化用户故事，制作宣发物料，组织宣发推广工作；\n3、运营活动落地：不定期参与品牌活动策划并协助落地拉新与促活活动；\n4、数据监控与复盘：整理推送数据、洞察用户反馈、结合转化漏斗等运营数据，基于数据平台输出结构化复盘报告。",
       "summary": "",
       "postedAt": "",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "publicOnly": true,
       "isBaseline": true
@@ -7423,7 +7318,7 @@
       "jdText": "1、负责TikTok Shop推荐相关产品的产品运营，包括产品需求收集和分析，制定产品Go-To-Market的策略，以产品渗透率提升为目标；\n2、联动产品团队和研发团队，推动功能落地，并面向全球市场进行培训与推广；\n3、与运营团队紧密合作，了解业务痛点，解决业务问题，推动产品优化迭代，在运营赋能和运营方法论上发力；\n4、通过数据监控与用户调研，持续优化工具使用效率，提升用户满意度；\n5、使用AI来提升工作效率。",
       "summary": "",
       "postedAt": "",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "publicOnly": true,
       "isBaseline": true
@@ -7457,7 +7352,7 @@
       "jdText": "1、协助负责平台商家侧会员、次卡等相关产品及内部管理工具的日常运营维护，收集业务侧、商家侧产品使用反馈及功能优化需求，梳理问题清单，跟进基础体验优化落地；\n2、负责产品日常监控与基础数据分析，定期整理运营数据报表，洞察数据变化原因，协助团队迭代运营动作、输出产品优化简易方案，助力提升产品使用率、功能渗透率及用户使用满意度；\n3、承担基础产品配置、运营名单台账维护、业务流程梳理等常规运营工作，配合完成各类专项数据统计、需求整理、资料汇总等辅助工作，保障日常业务高效运转；\n4、支持商家及业务侧日常运营答疑、问题排查对接，联动产品研发团队跟进常规问题闭环处理，沉淀常见问题文档、运营SOP及产品优化建议，提升整体运营效率；\n5、协助跟进产品版本上线宣导、基础培训材料制作、运营动作落地跟进等配套工作，配合完成各类产品运营专项任务。",
       "summary": "",
       "postedAt": "",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "publicOnly": true,
       "isBaseline": true
@@ -7474,7 +7369,7 @@
       "jdText": "1、负责技术工具产品的影响力、增长及开发者运营工作；\n2、负责技术工具产品的用户体验研究、分析与治理工作；\n3、负责业务及运营活动的数据监控及分析，能通过数据指导业务开展；\n4、策划并举办运营活动，通过活动方案促进用户增长、留存及活跃；\n5、与产品、设计、开发团队紧密合作，推进项目方案落地执行。",
       "summary": "",
       "postedAt": "",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "publicOnly": true,
       "isBaseline": true
@@ -7491,7 +7386,7 @@
       "jdText": "1、需求落地：协助梳理产品运营需求，参与活动PRD设计与落地，跟进各区域执行进度；\n2、数据洞察：收集项目运营数据，输出分析结论与优化建议，辅助区域团队调整运营手段；\n3、素材产出：使用AE等视频工具制作功能教育视频；借助AI创作工具产出功能宣推物料；\n4、用户触达：梳理各地区用户触达链路，整理文案，推进本地化；\n5、官号运营：支持产品功能官方账号运营，协助完成和PR团队、市场团队沟通。",
       "summary": "",
       "postedAt": "",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "publicOnly": true,
       "isBaseline": true
@@ -7508,7 +7403,7 @@
       "jdText": "1、参与豆包产品运营相关工作，协助产品功能与AI能力的运营方案设计、上线推广与持续优化，推动新功能触达、用户引导与使用渗透，提升功能渗透率和使用深度；\n2、协助策划并执行用户运营及增长活动，参与活动方案、达人营销、广告投放等策略的设计与落地，提升用户活跃与留存；\n3、负责产品运营数据的监控与分析，跟踪活跃、留存、功能使用、转化等核心指标，协助开展实验分析、效果复盘并输出可落地的优化建议；\n4、协助完成日常运营工作，包括反馈收集、产品问题定位与跟进、运营文档维护及跨团队沟通协调，主动发现并推动产品与运营流程优化。",
       "summary": "",
       "postedAt": "",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "publicOnly": true,
       "isBaseline": true
@@ -7525,7 +7420,7 @@
       "jdText": "1、需协助完成视频内容特征理解和挖掘、进行信息梳理并建设相关数据体系；\n2、参与行业与产品调研，完成数据整理、信息汇总及洞察输出；\n3、协助内容生态建设、内容引入与生态策略相关落地工作；\n4、参与用户需求挖掘、数据整理及产品需求跟进落地；\n5、跟进日常业务问题，及时响应、协调并推动问题解决。",
       "summary": "",
       "postedAt": "",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "publicOnly": true,
       "isBaseline": true
@@ -7542,7 +7437,7 @@
       "jdText": "1、协助完成各类用户研究分析工作，参与调研项目的需求分析、方案设计，统筹研究供应商管理及项目执行工作，完成专业研究报告撰写；\n2、通过各类渠道开展市场信息扫描，快速为业务侧输出有价值的信息与建议；\n3、深度参与研究项目的执行、推进、落地全流程工作。",
       "summary": "",
       "postedAt": "",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "publicOnly": true,
       "isBaseline": true
@@ -7576,7 +7471,7 @@
       "jdText": "1、协助完成各类用户研究分析工作，参与调研项目的需求分析、方案设计、管理研究供应商与执行项目，专业研究报告撰写；\n2、通过各种方式进行市场信息扫描，迅速为业务提供有价值信息和建议；\n3、深度参与研究项目的执行、推进、落地工作。",
       "summary": "",
       "postedAt": "",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "publicOnly": true,
       "isBaseline": true
@@ -7593,7 +7488,7 @@
       "jdText": "1、协助完成各类用户研究工作，包括但不限于桌面材料梳理，用户访谈，焦点小组，可用性测试，问卷数据分析等；\n2、能灵活通过各种方式快速进行市场信息扫描与分析整合，高效为业务提供有价值的信息和建议；\n3、独立思考解决问题，深度参与研究项目的执行、推进、落地工作。",
       "summary": "",
       "postedAt": "",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "publicOnly": true,
       "isBaseline": true
@@ -7610,7 +7505,7 @@
       "jdText": "1、用户需求洞察与分析：协助用户研究团队通过深度访谈、焦点小组、问卷调研等多种方法，收集并分析各类人群在特定学习、工作、生活场景下的主要需求与痛点，寻找AI产品机会点；\n2、产品价值测试与体验评估：参与AI产品/功能的概念测试、原型测试、上线后体验评估等，理解用户对产品/功能的价值感知，分析使用场景与使用习惯，评估产品/功能的易用性与满意度，为体验的迭代提升提供支撑；\n3、产品分析与趋势研究：协助跟踪分析全球同类产品动态、开展相关产品体验研究，了解AI行业发展趋势及用户偏好变化，为产品的优化和创新提供参考建议；\n4、报告撰写与汇报：协助整理研究数据，撰写用户研究报告，清晰、准确地呈现研究发现与建议；\n5、参与团队内部的讨论和头脑风暴，贡献自己的想法和见解。",
       "summary": "",
       "postedAt": "",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "publicOnly": true,
       "isBaseline": true
@@ -7627,7 +7522,7 @@
       "jdText": "1、协助完成各类用户研究工作，包括但不限于桌面材料梳理，用户访谈，焦点小组，可用性测试，问卷数据分析等；\n2、灵活通过各种方式快速进行市场信息扫描与分析整合，高效为业务提供有价值的信息和建议；\n3、独立思考解决问题，深度参与研究项目的执行、推进、落地工作。",
       "summary": "",
       "postedAt": "",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "publicOnly": true,
       "isBaseline": true
@@ -7644,7 +7539,7 @@
       "jdText": "1、协助完成各类用户研究工作，包括但不限于桌面材料梳理，用户访谈，焦点小组，可用性测试，问卷数据分析等；\n2、能灵活通过各种方式快速进行市场信息扫描与分析整合，高效为业务提供有价值的信息和建议；\n3、独立思考解决问题，深度参与研究项目的执行、推进、落地工作。",
       "summary": "",
       "postedAt": "",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "publicOnly": true,
       "isBaseline": true
@@ -7661,7 +7556,7 @@
       "jdText": "1、协助完成各类用户研究工作，包括但不限于桌面材料梳理，用户访谈，焦点小组，可用性测试，问卷数据分析等；\n2、能灵活通过各种方式快速进行市场信息扫描与分析整合，高效为业务提供有价值的信息和建议；\n3、独立思考解决问题，深度参与研究项目的执行、推进、落地工作。",
       "summary": "",
       "postedAt": "",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "publicOnly": true,
       "isBaseline": true
@@ -7695,7 +7590,7 @@
       "jdText": "1、参与沉浸式世界的题材策划与创意设计，梳理体验流程，通过短时头显原型验证视觉表达与体验可行性，并推进完整内容制作；\n2、围绕单个世界的创作目标，设计连续场景与视听节奏，探索从用户真实空间进入虚拟世界、再回到真实空间的体验衔接；\n3、使用人工智能编程与创作工具，将创意方案拆解为清晰的任务说明和验收标准，评估生成的画面、视频及声音效果，定位问题并推动迭代；\n4、参与视觉风格设计，探索适合实时渲染的发光、线稿、粒子、版画等程序化表现方式，协调画面构图、色彩、动态效果与声音设计；\n5、参与头显端体验测试，评估晕动不适、画面闪烁与运行流畅度，与团队协作优化内容质量、性能及体验舒适度。",
       "summary": "",
       "postedAt": "",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
       "publicOnly": true,
       "isBaseline": true
@@ -7728,7 +7623,7 @@
       "summary": "",
       "publicOnly": true,
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "isBaseline": true,
       "postedAt": ""
     },
@@ -7744,7 +7639,7 @@
       "summary": "",
       "publicOnly": true,
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "isBaseline": true,
       "postedAt": ""
     },
@@ -7760,7 +7655,7 @@
       "summary": "",
       "publicOnly": true,
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "isBaseline": true,
       "postedAt": ""
     },
@@ -7776,7 +7671,7 @@
       "summary": "",
       "publicOnly": true,
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "isBaseline": true,
       "postedAt": ""
     },
@@ -7792,7 +7687,7 @@
       "summary": "",
       "publicOnly": true,
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "isBaseline": true,
       "postedAt": ""
     },
@@ -7808,7 +7703,7 @@
       "summary": "",
       "publicOnly": true,
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "isBaseline": true,
       "postedAt": ""
     },
@@ -7824,7 +7719,7 @@
       "summary": "",
       "publicOnly": true,
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "isBaseline": true,
       "postedAt": ""
     },
@@ -7840,7 +7735,7 @@
       "summary": "",
       "publicOnly": true,
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "isBaseline": true,
       "postedAt": ""
     },
@@ -7856,7 +7751,7 @@
       "summary": "",
       "publicOnly": true,
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "isBaseline": true,
       "postedAt": ""
     },
@@ -7872,7 +7767,7 @@
       "summary": "",
       "publicOnly": true,
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "isBaseline": true,
       "postedAt": ""
     },
@@ -7888,7 +7783,7 @@
       "summary": "",
       "publicOnly": true,
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "isBaseline": true,
       "postedAt": ""
     },
@@ -7904,7 +7799,7 @@
       "summary": "",
       "publicOnly": true,
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "isBaseline": true,
       "postedAt": ""
     },
@@ -7920,7 +7815,7 @@
       "summary": "",
       "publicOnly": true,
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "isBaseline": true,
       "postedAt": ""
     },
@@ -7936,7 +7831,7 @@
       "summary": "",
       "publicOnly": true,
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "isBaseline": true,
       "postedAt": ""
     },
@@ -7952,7 +7847,7 @@
       "summary": "",
       "publicOnly": true,
       "firstSeenAt": "2026-12-25T20:38:17.020Z",
-      "lastSeenAt": "2027-01-02T02:01:07.986Z",
+      "lastSeenAt": "2027-01-02T09:18:29.111Z",
       "isBaseline": true,
       "postedAt": ""
     }
